@@ -1,0 +1,10 @@
+{
+  "name": "Remix: FoodKing",
+  "description": "Interactive food security companion with barcode scanner, food freshness scanner, temperature advisor, dynamic diet planner, custom dish generator, and Drago the dragon fruit mascot!",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
